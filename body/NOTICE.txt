@@ -1,0 +1,72 @@
+SEHATist 3D body — model attribution
+
+Z-Anatomy - The libre 3D atlas of anatomy - CC BY-SA 4.0
+https://github.com/Z-Anatomy/Models-of-human-anatomy
+
+BodyParts3D, © The Database Center for Life Science, licensed under
+CC Attribution 4.0 International (earlier releases: CC BY-SA 2.1 Japan)
+https://dbarchive.biosciencedbc.jp/en/bodyparts3d/
+
+Adapted by Anatomy Atlas (Sirwan Afifi), https://github.com/SirwanAfifi/anatomy-atlas
+— its notice, with the full list of its changes, follows below.
+
+Further changes for SEHATist (December 2026):
+- Removed the fibre textures and UV coordinates.
+- Simplified the geometry about tenfold (2.2 million to about 195,000
+  triangles) with meshoptimizer, and recompressed it with Meshopt.
+- Drawn with a pencil-hatching shader in place of the original materials.
+- Muscle regions grouped into the app's 14 muscle groups (muscle-map.json).
+- figure.glb: the muscles wrapped in one smooth skin (voxelised, smoothed and
+  simplified), with a plain head in place of the face, and each point tagged
+  with its muscle group.
+- sketch.glb: figure.glb reshaped to the outline of SEHATist's own front and
+  back drawings, with each point's place on those drawings stored on it.
+
+The drawings (body-front.jpg, body-back.jpg), their outline masks
+(outline-*.png) and the muscle shapes traced on them are SEHATist's own work
+and are not part of the adapted model; they are loaded beside it, not into it.
+
+The adapted body.glb, figure.glb, sketch.glb and muscle-map.json are distributed under Creative
+Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0):
+https://creativecommons.org/licenses/by-sa/4.0/ (full text: CC-BY-SA-4.0.txt).
+The source authors do not endorse SEHATist or these adaptations.
+The model is a teaching illustration, not patient-specific anatomy.
+
+three.js (MIT licence, THREE-LICENSE.txt) renders the model.
+
+------------------------------------------------------------------------
+ANATOMY ATLAS — 3D MODEL ATTRIBUTION
+
+Z-Anatomy - The libre 3D atlas of anatomy - CC-BY-SA 4.0
+https://github.com/Z-Anatomy/Models-of-human-anatomy
+Source revision: 6271cab1422c5b7baf7ee2a16ac21695da1bb295
+
+BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan
+https://dbarchive.biosciencedbc.jp/en/bodyparts3d/
+
+Original model: Kousaku Okubo / BodyParts3D.
+Z-Anatomy design, 3D, anatomy: Gauthier Kervyn.
+Z-Anatomy Blender add-on: Marcin Zielinski.
+The source authors do not endorse this application or its adaptations.
+
+The adapted male.glb and its derived anatomical metadata are distributed under
+Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Modifications for Anatomy Atlas:
+- Selected muscle, tendon, and supporting bone geometry; removed internal systems.
+- Normalized scale and orientation for a single interactive Three.js view.
+- Added PBR muscle/tendon materials and authored 2K multiscale fibre normal and roughness maps.
+- Applied bounded nonshrinking smoothing to muscle interiors, preserving material assignments and attachment tips.
+- Softened regular muscle/tendon boundary curves by at most 0.75 mm, retaining curve endpoints and branch junctions.
+- Subdivided broad low-density pectoral, deltoid, gluteal and trapezius surfaces once.
+- Joined/smoothed original head, hand, and foot surface regions for context.
+- Preserved individual muscle subdivisions and mapped 18 atlas muscle families.
+- Corrected the source's swapped upper/lower trapezius labels using mesh placement.
+- Compressed geometry with Meshopt using 16-bit positions, 14-bit normals and high-precision UVs; no geometry decimation.
+
+The fibre normal map is illustrative material detail, not measured fascicle data.
+The model is a teaching illustration, not patient-specific anatomy.
+No organs, internal-ear assets, cranial nerves, or source Wikipedia definitions
+are included in the exported model. Full upstream notices are preserved in
+UPSTREAM-LICENSE.txt; exact provenance and statistics are in manifest.json.

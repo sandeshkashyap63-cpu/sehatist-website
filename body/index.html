@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <meta name="robots" content="noindex" />
+    <title>SEHATist 3D body</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        background: #f5f2eb;
+        overflow: hidden;
+        -webkit-user-select: none;
+        user-select: none;
+        -webkit-tap-highlight-color: transparent;
+        font-family: -apple-system, system-ui, 'Segoe UI', Roboto, sans-serif;
+      }
+      #c {
+        display: block;
+        width: 100%;
+        height: 100%;
+        /* Sideways drags turn the body; vertical ones still scroll the screen. */
+        touch-action: pan-y;
+      }
+      #status {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #5b4e35;
+        font-size: 13px;
+        pointer-events: none;
+      }
+      .ready #status {
+        display: none;
+      }
+      #credits {
+        position: absolute;
+        left: 8px;
+        bottom: 6px;
+        font-size: 9px;
+        color: #8a7c62;
+        text-decoration: none;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="c"></canvas>
+    <div id="status">Loading the 3D body…</div>
+    <a id="credits" href="NOTICE.txt">3D model: Z-Anatomy, BodyParts3D · CC BY-SA 4.0</a>
+    <script type="module" src="viewer.min.js"></script>
+  </body>
+</html>
